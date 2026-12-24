@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+/* Token warna & font diambil dari dontscroll_design_system.md */
+@theme {
+  --color-pitch: #0a0b10;
+  --color-cyan-neon: #00f2fe;
+  --color-magenta: #fe2c55;
+  --color-cyan-muted: #00bec7;
+  --color-rose: #ff8890;
+  --color-surface: #13151d;
+  --color-elevated: #1a1b21;
+  --color-line: #2f3036;
+  --color-slate: #909097;
+  --color-silver: #c7c6cd;
+
+  --font-display: "Space Grotesk", sans-serif;
+  --font-body: "Ubuntu", sans-serif;
+  --font-mono: "Space Mono", monospace;
+}
+
+body { background: var(--color-pitch); color: #fff; font-family: var(--font-body); }
+button { cursor: pointer; }
